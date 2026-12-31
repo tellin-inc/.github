@@ -1,7 +1,9 @@
 <h1 align="center">Tellin - Community Health Files</h1>
 
-This repository contains the shared policies, issue templates and required workflows for the
+This repository contains the default [community health files][health-files] for the
 [`Tellin`](https://github.com/tellin-inc) organization.
+
+[health-files]: https://help.github.com/en/github/building-a-strong-community/creating-a-default-community-health-file
 
 ## Required workflows
 
