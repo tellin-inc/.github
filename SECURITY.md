@@ -7,7 +7,11 @@ researchers and the wider community in helping us keep them safe.
 
 **Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-Instead, email `ben@tellin.ai`.
+Instead, report them privately through one of the following channels:
+
+- **GitHub private vulnerability reporting** - use the **"Report a vulnerability"** button under the
+  **Security** tab of the affected repository. This is the preferred method.
+- **Email** - contact us at `ben@tellin.ai` if you are unable to use GitHub's reporting tool.
 
 When reporting, please include as much of the following as you can:
 
